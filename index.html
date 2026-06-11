@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PovertyConnect - ESD Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>💡 PovertyConnect</h1>
+    <p>Entrepreneurship Skill Development Project - SDG 1 Solution Startup</p>
+</header>
+
+<nav>
+    <a href="#problem">Problem</a>
+    <a href="#solution">Solution</a>
+    <a href="#market">Marketplace</a>
+    <a href="#skills">Skill Hub</a>
+    <a href="#business">Business Model</a>
+</nav>
+
+<!-- PROBLEM -->
+<section id="problem">
+    <h2>📉 Problem Statement</h2>
+    <p>
+        Millions of people remain unemployed due to lack of skills, education, and access to opportunities.
+    </p>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution">
+    <h2>💡 Our Solution</h2>
+    <p>
+        PovertyConnect bridges the gap between learners, trainers, and job providers in one platform.
+    </p>
+</section>
+
+<!-- MARKETPLACE -->
+<section id="market">
+    <h2>🏪 Opportunity Marketplace</h2>
+
+    <input id="jobTitle" placeholder="Job / Skill Opportunity">
+    <input id="company" placeholder="Company / NGO Name">
+    <button onclick="addOpportunity()">Post</button>
+
+    <ul id="opportunityList"></ul>
+</section>
+
+<!-- SKILL HUB -->
+<section id="skills">
+    <h2>📚 Skill Development Hub</h2>
+
+    <button onclick="showSkill('coding')">Coding</button>
+    <button onclick="showSkill('business')">Business</button>
+    <button onclick="showSkill('communication')">Communication</button>
+
+    <p id="skillBox"></p>
+</section>
+
+<!-- BUSINESS MODEL -->
+<section id="business">
+    <h2>💰 Business Model</h2>
+    <ul>
+        <li>Freemium skill courses</li>
+        <li>NGO partnerships</li>
+        <li>Sponsored job postings</li>
+    </ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
